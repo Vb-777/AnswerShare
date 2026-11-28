@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+cache/
+traces/
+results/live/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store

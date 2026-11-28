@@ -1,0 +1,30 @@
+# Deploy:  fly launch --no-deploy && fly postgres create && fly postgres attach <db>
+#          fly secrets set ANSWERSHARE_API_KEY=... GEMINI_API_KEY=... [LANGFUSE_PUBLIC_KEY=... LANGFUSE_SECRET_KEY=... LANGFUSE_HOST=...]
+#          fly deploy
+app = "answershare"
+primary_region = "bom"
+
+[build]
+
+[deploy]
+  release_command = "alembic upgrade head"
+  strategy = "rolling"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    grace_period = "10s"
+    interval = "15s"
+    method = "GET"
+    path = "/readyz"
+    timeout = "3s"
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1

@@ -1,0 +1,63 @@
+{
+ "brand": {
+  "name": "Asana",
+  "aliases": [
+   "Asana Inc"
+  ],
+  "domains": [
+   "asana.com"
+  ],
+  "facts": {
+   "founded": 2008,
+   "hq": null,
+   "starting_price_usd": null,
+   "free_plan": null,
+   "key_feature": null
+  }
+ },
+ "competitors": [
+  {
+   "name": "Trello",
+   "domains": [
+    "trello.com"
+   ]
+  },
+  {
+   "name": "Monday.com",
+   "aliases": [
+    "monday.com"
+   ],
+   "domains": [
+    "monday.com"
+   ]
+  },
+  {
+   "name": "ClickUp",
+   "domains": [
+    "clickup.com"
+   ]
+  },
+  {
+   "name": "Notion",
+   "domains": [
+    "notion.so",
+    "notion.com"
+   ]
+  },
+  {
+   "name": "Jira",
+   "domains": [
+    "atlassian.com"
+   ]
+  }
+ ],
+ "category": "project management software",
+ "audience": "a 10-person design agency",
+ "providers": [
+  "gemini"
+ ],
+ "questions_per_intent": 2,
+ "max_calls": 40,
+ "max_cost_usd": 0.5,
+ "deadline_s": 900
+}

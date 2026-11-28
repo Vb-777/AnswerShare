@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:16
+    environment: {POSTGRES_USER: answershare, POSTGRES_PASSWORD: answershare, POSTGRES_DB: answershare}
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U answershare"], interval: 3s, retries: 20}
+  migrate:
+    build: .
+    command: alembic upgrade head
+    environment: {DATABASE_URL: "postgresql://answershare:answershare@db:5432/answershare"}
+    depends_on: {db: {condition: service_healthy}}
+  api:
+    build: .
+    ports: ["8080:8080"]
+    environment:
+      DATABASE_URL: "postgresql://answershare:answershare@db:5432/answershare"
+      ANSWERSHARE_API_KEY: "${ANSWERSHARE_API_KEY:-dev-key}"
+      GEMINI_API_KEY: "${GEMINI_API_KEY:-}"
+    depends_on: {migrate: {condition: service_completed_successfully}}

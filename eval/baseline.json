@@ -1,0 +1,10 @@
+{
+ "mention_f1": 1.0,
+ "mention_f1_min_run": 1.0,
+ "citation_precision": 1.0,
+ "citation_recall": 1.0,
+ "claim_accuracy": 1.0,
+ "answer_share_error": 0.0,
+ "answer_share_error_max": 0.0,
+ "claim_critical_errors": 0
+}

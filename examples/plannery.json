@@ -1,0 +1,104 @@
+{
+ "brand": {
+  "name": "Plannery",
+  "aliases": [
+   "Plannery.io"
+  ],
+  "domains": [
+   "plannery.io"
+  ],
+  "facts": {
+   "founded": 2017,
+   "hq": "Pune",
+   "starting_price_usd": 6.0,
+   "free_plan": true,
+   "key_feature": "timeline view"
+  },
+  "ambiguous": false
+ },
+ "competitors": [
+  {
+   "name": "TaskNest",
+   "aliases": [
+    "Task Nest"
+   ],
+   "domains": [
+    "tasknest.com"
+   ],
+   "facts": {
+    "founded": 2014,
+    "hq": "Austin",
+    "starting_price_usd": 8.0,
+    "free_plan": true,
+    "key_feature": "client portals"
+   },
+   "ambiguous": false
+  },
+  {
+   "name": "Kanba",
+   "aliases": [],
+   "domains": [
+    "kanba.app"
+   ],
+   "facts": {
+    "founded": 2019,
+    "hq": "Berlin",
+    "starting_price_usd": 5.0,
+    "free_plan": false,
+    "key_feature": "automations"
+   },
+   "ambiguous": false
+  },
+  {
+   "name": "Stride",
+   "aliases": [
+    "Stride HQ"
+   ],
+   "domains": [
+    "stridehq.com"
+   ],
+   "facts": {
+    "founded": 2012,
+    "hq": "Toronto",
+    "starting_price_usd": 10.0,
+    "free_plan": false,
+    "key_feature": "resource planning"
+   },
+   "ambiguous": true
+  },
+  {
+   "name": "Orbitly",
+   "aliases": [],
+   "domains": [
+    "orbitly.co"
+   ],
+   "facts": {
+    "founded": 2020,
+    "hq": "Bengaluru",
+    "starting_price_usd": 4.0,
+    "free_plan": true,
+    "key_feature": "AI summaries"
+   },
+   "ambiguous": false
+  },
+  {
+   "name": "Workloop",
+   "aliases": [
+    "WorkLoop"
+   ],
+   "domains": [
+    "workloop.io"
+   ],
+   "facts": {
+    "founded": 2016,
+    "hq": null,
+    "starting_price_usd": 7.0,
+    "free_plan": true,
+    "key_feature": "time tracking"
+   },
+   "ambiguous": false
+  }
+ ],
+ "category": "project management software",
+ "audience": "a 10-person design agency"
+}

@@ -1,0 +1,21 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: {POSTGRES_USER: answershare, POSTGRES_HOST_AUTH_METHOD: trust, POSTGRES_DB: answershare}
+        ports: ["5433:5432"]
+        options: --health-cmd "pg_isready -U answershare" --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - run: pip install -e ".[dev]"
+      - run: ruff check answershare eval tests
+      - run: alembic upgrade head && alembic check
+      - run: pytest -q
+      - name: eval regression gate
+        run: python eval/run_eval.py --check
